@@ -40,13 +40,15 @@ Precisa do Python 3.9 ou mais novo (já vem no macOS e no Linux; no Windows, ins
 
 O Claude roda o script, escreve a nota sobre o seu ano e abre o wrapped no navegador. Toque (ou use as setas) para passar, espaço pausa. O arquivo fica em `~/claude-wrapped/claude-wrapped-<ano>.html`.
 
-Pra postar: no último cartão, "Salvar pra story" gera os cartões principais (tokens, modelo do ano, personalidade e o pôster) em 1080×1920; o ícone de compartilhar no topo salva o cartão da vez. As imagens são feitas no seu navegador, nada é enviado. No computador vão para os downloads; no celular, abre o compartilhar do sistema. Se o seu navegador recusar, abra o arquivo no Chrome ou no Edge.
+Pra postar: no último cartão, "Salvar pra story" gera os cartões principais (tokens, modelo do ano, personalidade e o pôster) em 1080×1920; o ícone de compartilhar no topo salva o cartão da vez. As imagens são feitas no seu navegador, nada é enviado. No computador vão para os downloads; no celular, abre o compartilhar do sistema. Se o seu navegador recusar, abra o arquivo no Chrome ou no Edge. Poste as imagens, não o arquivo `.html`: ele guarda o seu primeiro pedido do ano e o nome das suas pastas.
 
 Sem o Claude, dá para rodar direto (só não sai a nota):
 
 ```bash
 python3 ~/.claude/skills/claude-wrapped/scripts/wrapped.py --abrir
 ```
+
+No Windows, troque `python3` por `py` (ou `python`): lá o `python3` pode só abrir a Microsoft Store.
 
 Opções: `--ano 2026`, `--tz America/Sao_Paulo`, `--saida <pasta>`, `--sem-codex`, `--excluir <trecho da pasta>` (pula projetos) e `--automacao <trecho da pasta>` (projetos em que quem pede é um robô: contam nos tokens, não nos seus pedidos).
 
